@@ -1,0 +1,9 @@
+{
+  "name": "Punto Útil",
+  "short_name": "Punto Útil",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#FFFBF5",
+  "theme_color": "#E63E8C",
+  "icons": []
+}
